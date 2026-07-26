@@ -1,0 +1,109 @@
+{
+  "title": "The Tailor and the Naughty Elephant - 60s cut",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "gpu_budget_note": "12 keyframes (~60 GPU-s) + 10 VO lines (~60 GPU-s) + 2 Wan clips (~120 GPU-s) = ~240 GPU-s. Fits one free ZeroGPU day with headroom.",
+  "shots": [
+    {
+      "id": "01_establish",
+      "dur": 5.0,
+      "source": "keyframe",
+      "move": "push_in",
+      "vo": "In a little town with crooked streets, there was a little shop.",
+      "prompt": "3D animated children's film still, soft-pastel rounded 3D render, Pixar-like. Wide establishing shot of a cozy tailor's shop on a sunny cobblestone street corner, bolts of colourful fabric in the window, sewing machine inside, clothes rack, flower boxes, warm wooden door open. Warm golden morning light, muted pastel palette, rounded friendly shapes, storybook mood."
+    },
+    {
+      "id": "02_tobias_sewing",
+      "dur": 5.0,
+      "source": "keyframe",
+      "move": "pan_right",
+      "vo": "Tobias made the finest clothes in town, and hummed the worst tunes in town.",
+      "prompt": "3D animated children's film still, soft-pastel rounded 3D render, Pixar-like. A warm, friendly middle-aged tailor with a round face and gentle smile, brown leather apron over a light blue shirt, tan trousers, round wire-rim glasses, sitting at a sewing machine stitching a jacket, humming happily. Cozy shop interior, warm lamp light, pastel palette, medium shot."
+    },
+    {
+      "id": "03_trunk_door",
+      "dur": 4.5,
+      "source": "keyframe",
+      "move": "push_in_low",
+      "vo": "Every day, a little grey elephant named Nino came to visit.",
+      "prompt": "3D animated children's film still, soft-pastel rounded 3D render, Pixar-like. A small young grey elephant with big friendly brown eyes, short trunk, floppy ears and stubby tail peeking his head around the open wooden doorframe of a tailor's shop, ears wide, hopeful expression. Warm golden interior light, pastel palette, medium shot."
+    },
+    {
+      "id": "04_bread_gift",
+      "dur": 5.0,
+      "source": "keyframe",
+      "move": "push_in",
+      "vo": "There's my favourite customer! One bread roll, fresh this morning.",
+      "prompt": "3D animated children's film still, soft-pastel rounded 3D render, Pixar-like. The friendly middle-aged tailor in brown leather apron and round wire-rim glasses smiling warmly, holding out a fresh bread roll toward a small grey elephant's curling trunk. Cozy tailor shop, warm golden light, pastel palette, two-shot at eye level."
+    },
+    {
+      "id": "05_happy_montage",
+      "dur": 5.0,
+      "source": "keyframe",
+      "move": "pan_left",
+      "vo": "Every single day, for a whole year.",
+      "prompt": "3D animated children's film still, soft-pastel rounded 3D render, Pixar-like. The small grey elephant happily eating a bread roll with his trunk, eyes closed in bliss, the friendly tailor laughing beside him outside the shop. Sunny cobblestone street, warm golden light, pastel palette, wide two-shot."
+    },
+    {
+      "id": "06_mischief",
+      "dur": 4.5,
+      "source": "keyframe",
+      "move": "push_in_fast",
+      "vo": "But one morning, Tobias decided to play a little trick.",
+      "prompt": "3D animated children's film still, soft-pastel rounded 3D render, Pixar-like. Close-up of the middle-aged tailor with round wire-rim glasses holding up a sewing needle, a mischievous grin spreading across his round face, one eyebrow raised. Cozy shop interior, warm directional light, pastel palette, close-up."
+    },
+    {
+      "id": "07_the_poke",
+      "dur": 4.0,
+      "source": "wan",
+      "move": "none",
+      "retime": 1.25,
+      "vo": "Gotcha! Hehehe!",
+      "wan_prompt": "the tailor gently taps the elephant's trunk tip with a sewing needle, a quick playful boop, the trunk flinches back, comedic cartoon timing, smooth 3D animation",
+      "prompt": "3D animated children's film still, soft-pastel rounded 3D render, Pixar-like. The friendly tailor touching a tiny sewing needle to the very tip of a small grey elephant's outstretched trunk in the shop doorway. Warm light, pastel palette, close two-shot, comedic moment."
+    },
+    {
+      "id": "08_yowch",
+      "dur": 4.5,
+      "source": "keyframe",
+      "move": "shake_out",
+      "vo": "Yowch! Hey!",
+      "prompt": "3D animated children's film still, soft-pastel rounded 3D render, Pixar-like. A small grey elephant with big brown eyes recoiling in surprise, trunk curled up tight like a party blower, ears flying back, stumbling backwards out of a shop doorway. Sunny street, warm light, pastel palette, wide comedic shot."
+    },
+    {
+      "id": "09_sad_river",
+      "dur": 5.5,
+      "source": "keyframe",
+      "move": "push_in_slow",
+      "vo": "But Nino did not go home laughing.",
+      "prompt": "3D animated children's film still, soft-pastel rounded 3D render, Pixar-like. A small grey elephant sitting alone at a riverbank at dusk, head low, trunk drooping, staring at his reflection in the water. Soft blue and amber evening light, gentle melancholy mood, pastel palette, wide shot."
+    },
+    {
+      "id": "10_puddle",
+      "dur": 4.5,
+      "source": "keyframe",
+      "move": "push_in",
+      "vo": "The next morning, he found a very muddy puddle.",
+      "prompt": "3D animated children's film still, soft-pastel rounded 3D render, Pixar-like. A small grey elephant dipping his trunk deep into a big brown muddy puddle on a cobblestone street, cheeks swelling enormously, eyes wide and determined. Bright morning light, pastel palette, close shot."
+    },
+    {
+      "id": "11_the_splash",
+      "dur": 5.0,
+      "source": "wan",
+      "move": "none",
+      "retime": 1.0,
+      "vo": "",
+      "wan_prompt": "a huge arc of muddy water sprays from the elephant's trunk across a line of clean white laundry, water splashing dramatically in slow motion, droplets flying, cinematic slapstick, smooth 3D animation",
+      "prompt": "3D animated children's film still, soft-pastel rounded 3D render, Pixar-like. A small grey elephant spraying a huge arc of muddy brown water from his trunk across a washing line of clean white shirts outside a tailor's shop, water droplets flying everywhere, the tailor standing drenched and astonished. Bright sunny street, pastel palette, dynamic wide shot."
+    },
+    {
+      "id": "12_truce",
+      "dur": 7.5,
+      "source": "keyframe",
+      "move": "push_in_slow",
+      "vo": "Never play a trick on someone that you wouldn't want played on you.",
+      "prompt": "3D animated children's film still, soft-pastel rounded 3D render, Pixar-like. The friendly tailor, still damp and laughing warmly, sitting on a step beside a small grey elephant at golden hour, sharing a bread roll, clean white laundry glowing behind them. Warm sunset light, cosy happy mood, pastel palette, wide two-shot."
+    }
+  ]
+}
