@@ -239,7 +239,17 @@ elephant and tailor, elephant story, tailor story, friendship story, forgiveness
 
 ### Thumbnail
 
-**I was not able to inspect the channel's thumbnails** — every YouTube image host is blocked by this environment's proxy, and I won't describe images I haven't seen. What the scene analysis does establish about the channel's visual language: heavily saturated, warm, high-key daylight; anthropomorphic animals in human clothing; expressive faces in medium close-up. The safe brief is the story's peak moment — Tobias drenched, Nino mid-spray, both faces readable at phone size — but confirm against the real thumbnails before committing.
+Inspected directly (two thumbnails: the 2.1M-view *Wolf and the Seven Little Goats* and the newest, *Ricky the Brave Hedgehog*). The pattern:
+
+- **Characters on one side, large display title text on the other.** The text is the *story name only*, not the full YouTube title.
+- **Warm golden light on the characters, darker background behind the text** so it stays legible at phone size.
+- **Full-body or waist-up character groups**, facing each other, mid-emotion — mother goat surrounded by her seven kids beside a lit fireplace; the two hedgehogs smiling at one another in a doorway.
+- **No arrows, no red circles, no shock faces.** It reads as a storybook cover, not a reaction thumbnail.
+- Typography is not perfectly consistent — one uses an elegant white serif, the other bold cream-and-gold caps — so there's latitude here.
+
+**The most important finding: the channel does not put the conflict on the thumbnail.** The wolf — the entire antagonist of a 2.1M-view video — is absent from its own thumbnail. They sell the warm moment, not the peril.
+
+So for this story the brief is **not** the splash. Use **Tobias and Nino sharing bread at golden hour** (the closing beat), characters left, title text right.
 
 ---
 
