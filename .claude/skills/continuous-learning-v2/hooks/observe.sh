@@ -152,10 +152,12 @@ fi
 
 # Layer 1: entrypoint. Only interactive terminal sessions should continue.
 # sdk-ts: Agent SDK sessions can be human-interactive (e.g. via Happy).
+# remote_desktop: Claude Code on the web / cloud sessions are also
+# human-interactive (a person is driving the conversation in real time).
 # Non-interactive SDK automation is still filtered by Layers 2-5 below
 # (ECC_HOOK_PROFILE=minimal, ECC_SKIP_OBSERVE=1, agent_id, path exclusions).
 case "${CLAUDE_CODE_ENTRYPOINT:-cli}" in
-  cli|sdk-ts|claude-desktop|claude-vscode) ;;
+  cli|sdk-ts|claude-desktop|claude-vscode|remote_desktop) ;;
   *) exit 0 ;;
 esac
 
